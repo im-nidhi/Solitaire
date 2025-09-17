@@ -1,0 +1,39 @@
+footer {
+  bottom: 0;
+  width: 100%;
+  background-color: #052238;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 50px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.footer1,
+.footer2 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer1 h4,
+.footer2 h4 {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #f0f0f0;
+}
+
+.footer1 li,
+.footer2 li {
+  list-style: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer1 li:hover,
+.footer2 li:hover {
+  color: #00bcd4; /* Accent hover color */
+}

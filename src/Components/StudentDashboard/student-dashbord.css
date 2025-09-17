@@ -1,0 +1,90 @@
+/* Dashboard Layout */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #1e3a8a; /* blue */
+  color: white;
+  padding: 20px;
+}
+
+.sidebar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar ul li:hover {
+  background: #2563eb;
+}
+
+.sidebar .logout-btn {
+  background: #b808a9; /* red */
+  text-align: center;
+  color: white;
+}
+
+.sidebar .logout-btn:hover {
+  background: #b91c1c;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  background: #f3f4f6;
+}
+
+.dashboard-header h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Status Card */
+.status-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.status-card .pending {
+  color: #d97706; /* orange */
+  font-weight: bold;
+}
+
+/* Notifications */
+.notifications {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.notifications ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+.notifications li {
+  margin-bottom: 8px;
+}
